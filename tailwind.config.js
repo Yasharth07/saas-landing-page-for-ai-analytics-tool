@@ -1,1 +1,1 @@
-module.exports = { content: [ './src/**/*.{js,jsx,ts,tsx}' ], theme: { extend: { colors: { primary: '#007bff', secondary: '#6c757d', background: '#f8f9fa', text: '#343a40', accent: '#28a745' } } }, plugins: [] };
+module.exports = { content: [ './src/**/*.{js,jsx,ts,tsx}' ], theme: { extend: { colors: { primary: '#007BFF', secondary: '#6C757D', background: '#F8F9FA', text: '#343A40', accent: '#FFC107' } } }, plugins: [] };
